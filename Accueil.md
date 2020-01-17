@@ -12,7 +12,7 @@ Extraire l'archive et exécuter InstallMailsInBox.exe, puis suivre les instructi
 Lors de son premier lancement, vous devez créer un ou plusieurs nouveaux comptes, ou importer des comptes de courrier de notre précédent programme MailAttente, ou importer des comptes Outlook et Thunderbird. Dans ces deux dernier cas, les mots de passe ne sont pas importés et vous devez les mettre à jour en éditant le(s) compte(s) correspondant(s).
 
 Dans des conditions normales, **Courriels en attente** peut être minimisé dans la zone de notification. 
-Il ne peut être fermé que par un clic doit sur son icône et le menu _Quitte_, ou dans sa fenêtre principale avec le bouton **Quitte**.
+Il ne peut être fermé que par un clic doit sur son icône et le menu _Quitte_, ou dans sa fenêtre principale avec le bouton _Quitte_.
 
 ### DESINSTALLATION
 Utiliser le système de gestion de programmes du panneau de configuration pour désinstaller le programme.

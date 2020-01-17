@@ -1,10 +1,32 @@
 # Mails In Box
 [Vers la page d'accueil en Français ](https://github.com/bb84000/mailsinbox/wiki/Accueil)
 
-ContactManager is a program to store and manage your contacts' informations.
-
-### Main features
-Contacts import and export: csv and vCard
-Géolocation : coordinates and location on a map.
+Mails In Box is a program to periodically check if there are mails on POP3 and IMAP mailboxes.
 
 ![Mails In Box](https://github.com/bb84000/mailsinbox/raw/master/images/mailsinboxe.jpg)
+
+**INSTALLATION
+Extract archive and run InstallMailInBox.exe, then follow instructions of the setup program.
+
+**USAGE
+On first run, you must create new account(s), or import account from previous MailAttente
+or import account(s) from Outlook 2007-2013 and Thunderbird. In the two latter cases, passwords are not imported
+and you need to update them by editing the account(s).
+
+The program can be run at windows start and minimized, click the Settings button.
+
+In regular conditions, Mails In Box can run minimized in the system tray.
+It can onbly be closed by right click on its icon and choose Quit, or in its main windows,
+with Quit button.
+
+**UNINSTALL
+Use control panel's program management system to uninstall the program.
+
+**NOTICE
+Mails In Box software can be used fee of charge.
+Use the program at your own risks. Take care, mail delete on server is irreversible.
+OpenSSL license http://www.openssl.org .
+Outlook, Windows trademarks are property of Microsoft Corporation.
+Sources (Windows and Linux) are available on [GitHub](https://github.com/bb84000/mailsinbox)
+
+

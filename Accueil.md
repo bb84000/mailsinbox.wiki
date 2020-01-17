@@ -1,8 +1,7 @@
 # Courriels en attente
 [Go to English home page ](https://github.com/bb84000/mailsinbox/wiki/Home)
 
-Courriels en attente est un programme qui vérifie périodiquement s'il y a des courriels sur les boîtes POP3 et IMAP
-Mails In Box is a program to periodically check if there are mails on POP3 and IMAP mailboxes.
+**Courriels en attente** est un programme qui vérifie périodiquement s'il y a des courriels sur les boîtes POP3 et IMAP
 
 ![Courriels en attente](https://github.com/bb84000/mailsinbox/raw/master/images/mailsinbox.jpg)
 
@@ -12,15 +11,15 @@ Extraire l'archive et exécuter InstallMailsInBox.exe, puis suivre les instructi
 ### UTILISATION
 Lors de son premier lancement, vous devez créer un ou plusieurs nouveaux comptes, ou importer des comptes de courrier de notre précédent programme MailAttente, ou importer des comptes Outlook et Thunderbird. Dans ces deux dernier cas, les mots de passe ne sont pas importés et vous devez les mettre à jour en éditant le(s) compte(s) correspondant(s).
 
-Dans des conditions normales, Courriels en attente peut être minimisé dans la zone de notification. 
-Il ne peut être fermé que par un clic doit sur son icône et le menu Quitte, ou dans sa fenêtre principale avec le bouton Quitte.
+Dans des conditions normales, **Courriels en attente** peut être minimisé dans la zone de notification. 
+Il ne peut être fermé que par un clic doit sur son icône et le menu _Quitte_, ou dans sa fenêtre principale avec le bouton **Quitte**.
 
 ### DESINSTALLATION
 Utiliser le système de gestion de programmes du panneau de configuration pour désinstaller le programme.
 
 ### NOTE
-Le logiciel Courriels en attente peut être utilisé librement.
-Utilisez Courriels en attente à vos risques et périls. Attention, l'effacement d'un message sur le serveur est irréversible.
+Le logiciel **Courriels en attente** peut être utilisé librement.
+Utilisez **Courriels en attente** à vos risques et périls. Attention, l'effacement d'un message sur le serveur est irréversible.
 Licence OpenSSL http://www.openssl.org .
 Les marques Outlook, Windows sont la propriété de Microsoft Corporation.
 Thunderbird est une marque de la fondation Mozilla.

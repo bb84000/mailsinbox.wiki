@@ -7,4 +7,4 @@ ContactManager is a program to store and manage your contacts' informations.
 Contacts import and export: csv and vCard
 Géolocation : coordinates and location on a map.
 
-![Mails In Box](https://raw.githubusercontent.com/bb84000/contactmanager/master/images/contactmanager_en.jpg)
+![Mails In Box](https://github.com/bb84000/mailsinbox/raw/master/images/mailsinboxe.jpg)

@@ -23,8 +23,8 @@ Use control panel's program management system to uninstall the program.
 **Mails In Box** software can be used fee of charge.
 Use the program at your own risks. Take care, mail delete on server is irreversible.
 OpenSSL license http://www.openssl.org .
-Outlook, Windows trademarks are property of Microsoft Corporation.
-Thunderbird is a mark of the Mozilla Fundation.
+Outlook and Windows trademarks and logos are property of Microsoft Corporation, Thunderbird name and logo are property ogf Mozilla Fundation, and are represented to indocate the mail client launched by the program.
+
 Sources (Windows and Linux) are available on [GitHub](https://github.com/bb84000/mailsinbox)
 
 

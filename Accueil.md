@@ -21,6 +21,7 @@ Utiliser le système de gestion de programmes du panneau de configuration pour d
 Le logiciel **Courriels en attente** peut être utilisé librement.
 Utilisez **Courriels en attente** à vos risques et périls. Attention, l'effacement d'un message sur le serveur est irréversible.
 Licence OpenSSL http://www.openssl.org .
-Les marques Outlook, Windows sont la propriété de Microsoft Corporation.
-Thunderbird est une marque de la fondation Mozilla.
+Les marques et logos Outlook et Windows sont la propriété de Microsoft Corporation, la marque et
+le logo Thunderbird sont la propriété de la Fondation Mozilla, et sont représentés pour
+indiquer le client courriel lancé par le programme.  
 Sources (Windows et Linux) disponibles sur[GitHub](https://github.com/bb84000/mailsinbox)

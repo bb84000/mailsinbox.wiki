@@ -3,7 +3,7 @@
 
 **Mails In Box** is a program to periodically check if there are mails on POP3 and IMAP mailboxes.
 
-![Mails In Box](https://github.com/bb84000/mailsinbox/raw/master/images/mailsinboxe.jpg)
+![Mails In Box](https://github.com/bb84000/mailsinbox/raw/master/help/images/mailsinboxe.jpg)
 
 ### INSTALLATION
 Extract archive and run InstallMailInBox.exe, then follow instructions of the setup program.

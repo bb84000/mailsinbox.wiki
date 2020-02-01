@@ -3,7 +3,7 @@
 
 **Courriels en attente** est un programme qui vérifie périodiquement s'il y a des courriels sur les boîtes POP3 et IMAP
 
-![Courriels en attente](https://github.com/bb84000/mailsinbox/raw/master/images/mailsinbox.jpg)
+![Courriels en attente](https://github.com/bb84000/mailsinbox/raw/master/help/images/mailsinbox.jpg)
 
 ### INSTALLATION
 Extraire l'archive et exécuter InstallMailsInBox.exe, puis suivre les instructions du programme d'installation.

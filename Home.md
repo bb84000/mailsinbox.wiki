@@ -6,7 +6,7 @@
 ![Mails In Box](https://github.com/bb84000/mailsinbox/raw/master/help/images/mailsinboxe.jpg)
 
 ### INSTALLATION
-Extract archive and run InstallMailInBox.exe, then follow instructions of the setup program.
+[Download archive](https://github.com/bb84000/mailsinbox/raw/master/mailsinbox.zip), extract and run InstallMailInBox.exe, then follow instructions of the setup program.
 
 ### USAGE
 On first run, you must create new account(s), or import account from previous MailAttente or import account(s) from Outlook 2007-2013 and Thunderbird. In the two latter cases, passwords are not imported and you need to update them by editing the account(s).

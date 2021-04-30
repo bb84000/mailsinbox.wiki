@@ -18,10 +18,10 @@ Il ne peut être fermé que par un clic doit sur son icône et le menu _Quitte_,
 Utiliser le système de gestion de programmes du panneau de configuration pour désinstaller le programme.
 
 ### NOTE
-Le logiciel **Courriels en attente** peut être utilisé librement.
-Utilisez **Courriels en attente** à vos risques et périls. Attention, l'effacement d'un message sur le serveur est irréversible.
-Licence OpenSSL http://www.openssl.org .
+Le logiciel **Courriels en attente** peut être utilisé librement.<br>
+Utilisez **Courriels en attente** à vos risques et périls. Attention, l'effacement d'un message sur le serveur est irréversible.<br>
+Licence OpenSSL http://www.openssl.org .<br>
 Les marques et logos Outlook et Windows sont la propriété de Microsoft Corporation, la marque et
 le logo Thunderbird sont la propriété de la Fondation Mozilla, et sont représentés pour
-indiquer le client courriel lancé par le programme.  
+indiquer le client courriel lancé par le programme.<br>  
 Sources (Windows et Linux) disponibles sur[GitHub](https://github.com/bb84000/mailsinbox)

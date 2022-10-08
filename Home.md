@@ -11,11 +11,15 @@
 ### USAGE
 On first run, you must create new account(s), or import account from previous MailAttente or import account(s) from Outlook 2007-2013 and Thunderbird. In the two latter cases, passwords are not imported and you need to update them by editing the account(s).
 
+The program cannot use OAuth2 authentification method. Use instead an application specific password given by the mail service. 
+
 The program can be run at windows start and minimized, click the Settings button.
 
 In regular conditions, **Mails In Box** can run minimized in the system tray.<br>
 It can onbly be closed by right click on its icon and choose _Quit_, or in its main windows,
 with _Quit_ button.
+
+
 
 ### UNINSTALL
 Use control panel's program management system to uninstall the program.

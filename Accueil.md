@@ -11,6 +11,8 @@
 ### UTILISATION
 Lors de son premier lancement, vous devez créer un ou plusieurs nouveaux comptes, ou importer des comptes de courrier de notre précédent programme MailAttente, ou importer des comptes Outlook et Thunderbird. Dans ces deux dernier cas, les mots de passe ne sont pas importés et vous devez les mettre à jour en éditant le(s) compte(s) correspondant(s).
 
+Le programme ne gère pas l'authentification OAuth2. Utilisez à la place un mot de passe spécifique à l'application obtenu auprès du service de courrier.
+
 Dans des conditions normales, **Courriels en attente** peut être minimisé dans la zone de notification. 
 Il ne peut être fermé que par un clic doit sur son icône et le menu _Quitte_, ou dans sa fenêtre principale avec le bouton _Quitte_.
 

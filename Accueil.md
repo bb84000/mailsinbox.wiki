@@ -6,7 +6,9 @@
 ![Courriels en attente](https://github.com/bb84000/mailsinbox/raw/master/help/images/mailsinbox.jpg)
 
 ### INSTALLATION
-[Télécharger l'archive](https://github.com/bb84000/mailsinbox/raw/master/mailsinbox.zip), puis extraire et exécuter InstallMailsInBox.exe, et suivre les instructions du programme d'installation.
+[Télécharger l'archive](https://github.com/bb84000/mailsinbox/raw/master/mailsinbox.zip).
+Après le téléchargement, débloquer le fichier zip (Clic droit sur le fichier dans l'**Explorateur de fichiers**, 
+dans le menu, clic gauche sur "**Propriétés**", cocher la case "**Débloquer**" puis cliquez sur le bouton "**OK**". Extraire et exécuter **InstallMailsInBox.exe**, et suivre les instructions du programme d'installation.
 
 ### UTILISATION
 Lors de son premier lancement, vous devez créer un ou plusieurs nouveaux comptes, ou importer des comptes de courrier de notre précédent programme MailAttente, ou importer des comptes Outlook et Thunderbird. Dans ces deux dernier cas, les mots de passe ne sont pas importés et vous devez les mettre à jour en éditant le(s) compte(s) correspondant(s).

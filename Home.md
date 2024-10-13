@@ -7,7 +7,7 @@
 
 ### INSTALLATION
 [Download archive](https://github.com/bb84000/mailsinbox/raw/master/mailsinbox.zip).
-After the download, unlock the zip file (rigth click on the file in **File Explorer**, in the menu, left click on "**Properties**", check the "**Unlock**" case and click the "**OK**" button. Extract and run **InstallMailInBox.exe**.  If the system informs you that application is not verified by Microsoft, click the button or the link allwing to bypass, then follow instructions of the setup program.
+After the download, unlock the zip file (rigth click on the file in **File Explorer**, in the menu, left click on "**Properties**", check the "**Unlock**" case and click the "**OK**" button. Extract and run **InstallMailInBox.exe**.  If the system informs you that application is not verified by Microsoft, click the button or the link allowing to bypass, then follow instructions of the setup program.
 
 ### USAGE
 On first run, you must create new account(s), or import account from previous MailAttente or import account(s) from Outlook 2007-2013 and Thunderbird. In the two latter cases, passwords are not imported and you need to update them by editing the account(s).
